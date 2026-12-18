@@ -3,22 +3,22 @@
 # Format: key=value. engine/VERSION is the single source of truth for the
 # Chromium version (R5); every version below must agree with it.
 
-chromium_version=157.0.8103.50
+chromium_version=159.0.8154.112
 chromium_git=https://chromium.googlesource.com/chromium/src.git
-chromium_tag=157.0.8103.50
-chromium_commit=049750111b1e5c11565c792b2aeed5541f332bad
+chromium_tag=159.0.8154.112
+chromium_commit=320e043c27115e490236803d38a3bac84239eff5
 # Source used by the build: the official "-lite" tarball, verified by
 # ungoogled-chromium utils/downloads.py against its published .hashes file.
-chromium_tarball=https://commondatastorage.googleapis.com/chromium-browser-official/chromium-157.0.8103.50-lite.tar.xz
+chromium_tarball=https://commondatastorage.googleapis.com/chromium-browser-official/chromium-159.0.8154.112-lite.tar.xz
 # SHA-256 observed in S1 (matches upstream .hashes):
-chromium_tarball_sha256=6511dc3808736004f03a82397a2fa251757f4b6632e2d848bc79ee25b77c7f0f
+chromium_tarball_sha256=3a8baafad4d3c8d02d4be08255a64494e5f00487aaeb678a1a15f33b91d8b9ba
 
 ucw_repo=https://github.com/ungoogled-software/ungoogled-chromium-windows.git
-ucw_tag=157.0.8103.50-1.1
-ucw_commit=328db819f7da5d571207e243150a14c45c7e06c2
+ucw_tag=159.0.8154.112-1.1
+ucw_commit=605b889833622c8886334b148c7719ddaef1b856
 
 ungoogled_repo=https://github.com/ungoogled-software/ungoogled-chromium.git
-ungoogled_tag=157.0.8103.50-1
-ungoogled_tag_object=52cf525695e93d845562dc81d5ab6f8041831958
+ungoogled_tag=159.0.8154.112-1
+ungoogled_tag_object=fd9b1e4db7b85cf181bd5d36986cdea6d53a409c
 # The submodule commit ungoogled-chromium-windows pins at ucw_commit.
-ungoogled_commit=f5d393f22a60fa4f79f42dbb26acd0bcc01995ae
+ungoogled_commit=f14b2da7fafc8546ae2b303fcbb5df360ecb04a3
